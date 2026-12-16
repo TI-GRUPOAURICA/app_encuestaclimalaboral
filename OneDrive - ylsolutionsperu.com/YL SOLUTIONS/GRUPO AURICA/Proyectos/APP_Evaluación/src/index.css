@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary-blue: #345D9D;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f3f4f6; /* bg-gray-100 de tailwind para contraste suave */
+}
+
+/* Configuramos el tema de tailwind con la fuente de google y nuestro azul primario */
+@theme {
+  --font-sans: 'Montserrat', sans-serif;
+  --color-primary: #345D9D;
+  --color-primary-dark: #2a4c82;
+  --color-primary-light: #4972b5;
+}
